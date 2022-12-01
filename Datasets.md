@@ -6,8 +6,8 @@ This wiki page documents all of the datasets used by AgWISE. Below we provide a 
 |---------------------|----------------------|---------|--------------------|--------------|
 | Weather and climate | [[CHIRPS]]           | 2.0     | Dynamic monitoring | Monthly      |
 | Weather and climate | [[CHIRTS]]           | 1.0     | Dynamic monitoring | Monthly      |
-| Weather and climate | [[WorldClim]]        | 2.1     | Static avg.        | N/A          |
 | Weather and climate | [[AgERA5]]           | 1.0     | Dynamic monitoring | Monthly      |
+| Weather and climate | [[WorldClim]]        | 2.1     | Static avg.        | N/A          |
 | Weather and climate | [[TerraClimate]]     | unk     | Static avg.        | N/A          |
 | Weather and climate | [[TerraClimate]]     | unk     | Dynamic annual     | Yearly       |
 | Soils               | [[iSDASoil]]         | unk     | Static avg.        | N/A          |
