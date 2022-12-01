@@ -15,6 +15,10 @@ Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is a 35-
 
 ### Variables included
 
-| Variable name | Description                                               | Temporal resolution | Units  |
-|---------------|-----------------------------------------------------------|---------------------|--------|
-| Precipitation | Total precipitation accumulated over the course of a day  | daily               | mm/day |
+| Variable name | Description                                              | Temporal resolution | Units  |
+|---------------|-----------------------------|---------------|---------------|
+| Precipitation | Total precipitation accumulated over the course of a day | daily               | mm/day |
+
+### Sample image of the dataset
+
+![](images/totrain_oct22.png)
