@@ -1,2 +1,3 @@
 [[Home]]: The AgWISE agronomy tool
-  - [[Datasets]]
+  1. [[Datasets]]
+    1.1 [[CHIRPS]] 
