@@ -1,3 +1,3 @@
-[[Home]]: The AgWISE agronomy tool
-  1. [[Datasets]]
-    1.1 [[CHIRPS]] 
+[The AgWISE agronomy tool](https://github.com/AgWISE-EiA/AgWISE-generic/wiki)
+* [[Datasets]]
+  * Weather and climate: [[CHIRPS]]
